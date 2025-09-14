@@ -1,0 +1,3 @@
+npx create-react-app elitebos365
+cd elitebos365
+npm install
